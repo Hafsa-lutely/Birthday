@@ -1,0 +1,105 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(#ED6A5A, #F4F1BB);
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #DA5552;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #DA5552;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #DA5552;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cake {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExczMzeGhwcWxsNDFiZjZsaDczajhkcGN3bnV1amMzZjVoZjByamdxciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/aQYR1p8saOQla/giphy.gif");
+}
+
+#gift-img-faint:hover {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzI0YTZka3VlcDF3bmlnYmRpaXVpajE4ZzIwbTA3ZjFlM3Jqc3ByNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l3V0xtJ0n5IVjOyuQ/giphy.gif");
+}
+
+#gift-img-beautiful:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2NobWwydXBpYWlqNGp3YWN5enNjdzE5eXozeGxwMDF0ajY4MjE2MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Pid08Kw1K8Qae9dAX2/giphy.gif");
+}
+
+#gift-img-nobody:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm85YWM1NzY3MWN2Y2k3emdpc242dXFhcDl5MDdvanJ3N3Jzc25lYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l1J9uPMOQOqO8tfAQ/giphy.gif");
+}
+
+#gift-img-cake:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjAxZGN4ODY4cjdraXNwd3h4YmR0ZTF2a2V3ajQyamtkNXA3bzYwaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GXnaqmGcg1CTu/giphy.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
